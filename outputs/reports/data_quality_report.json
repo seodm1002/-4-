@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-05-26T15:24:14",
+  "bundle_source": "official_public_data",
+  "collected_at": "2026-05-26T15:24:14",
+  "months": [
+    "2026-04",
+    "2026-05"
+  ],
+  "total_event_records": 8,
+  "matched_event_records": 8,
+  "unmatched_event_records": 0,
+  "event_match_rate": 1.0,
+  "total_facility_records": 5,
+  "matched_facility_records": 5,
+  "unmatched_facility_records": 0,
+  "facility_match_rate": 1.0,
+  "facility_match_rate_by_operation": {
+    "clifClhsv1": {
+      "total_records": 3,
+      "matched_records": 3,
+      "unmatched_records": 0,
+      "match_rate": 1.0
+    },
+    "clifNtnLbrryv1": {
+      "total_records": 2,
+      "matched_records": 2,
+      "unmatched_records": 0,
+      "match_rate": 1.0
+    }
+  },
+  "top_unmatched_examples": {
+    "events": [],
+    "facilities": []
+  }
+}

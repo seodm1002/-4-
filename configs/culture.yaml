@@ -1,0 +1,105 @@
+project:
+  name: TopoCulture
+  seed: 42
+  start_month: "2023-01"
+  periods: 36
+
+data:
+  sample_dataset_path: data/sample/topoculture_panel.csv
+  fallback_snapshot_path: data/sample/culture_region_snapshot.json
+  raw_bundle_path: data/raw/culture_api_bundle.json
+  processed_snapshot_path: data/processed/culture_region_snapshot_live.json
+  processed_dataset_path: data/processed/topoculture_panel_live.csv
+  processed_event_signals_path: data/processed/culture_event_signals.csv
+
+live_data:
+  use_api_if_key_available: true
+  timeout_seconds: 20
+  prefer_processed_snapshot_if_available: true
+  prefer_processed_dataset_if_available: true
+  collection_months: 6
+  event_rows_per_page: 80
+  facility_rows_per_page: 200
+  max_pages: 4
+  service_types:
+    - A
+    - B
+    - C
+  facility_operations:
+    - clifClhsv1
+    - clifNtnLbrryv1
+
+model:
+  target_column: next_month_demand_index
+  test_size: 0.25
+  strategy: lag_residual_extra_trees
+  lag_residual_extra_trees:
+    lag_feature: lag_1
+    holdout_column: month
+    alpha_step: 0.05
+    validation_fraction: 0.25
+    n_estimators: 320
+    min_samples_leaf: 1
+  extra_trees_params:
+    n_estimators: 320
+    min_samples_leaf: 1
+  xgboost_params:
+    n_estimators: 320
+    max_depth: 4
+    learning_rate: 0.05
+    subsample: 0.85
+    colsample_bytree: 0.85
+    random_state: 42
+    n_jobs: -1
+
+regions:
+  Seoul:
+    display_name_ko: 서울
+    tourism_bias: 1.10
+    density_bias: 1.05
+    official_links:
+      - label: 문화포털 오픈API 가이드
+        url: https://www.culture.go.kr/portal/main/contents.do?menuNo=200155
+      - label: 문화공공데이터광장
+        url: https://www.culture.go.kr/data/openapi/openapiList.do
+  Busan:
+    display_name_ko: 부산
+    tourism_bias: 1.00
+    density_bias: 0.92
+    official_links:
+      - label: 지역문화통합정보시스템 OpenAPI
+        url: https://www.culture.go.kr/local/gdnc/openApiView.do
+  Gangwon:
+    display_name_ko: 강원
+    tourism_bias: 0.97
+    density_bias: 0.72
+    official_links:
+      - label: 지역문화통합정보시스템 OpenAPI
+        url: https://www.culture.go.kr/local/gdnc/openApiView.do
+  Jeonbuk:
+    display_name_ko: 전북
+    tourism_bias: 0.90
+    density_bias: 0.75
+    official_links:
+      - label: 문화공공데이터광장
+        url: https://www.culture.go.kr/data/openapi/openapiList.do
+  Jeonnam:
+    display_name_ko: 전남
+    tourism_bias: 0.88
+    density_bias: 0.68
+    official_links:
+      - label: 문화공공데이터광장
+        url: https://www.culture.go.kr/data/openapi/openapiList.do
+  Jeju:
+    display_name_ko: 제주
+    tourism_bias: 1.15
+    density_bias: 0.66
+    official_links:
+      - label: 문화포털 오픈API 가이드
+        url: https://www.culture.go.kr/portal/main/contents.do?menuNo=200155
+
+recommendations:
+  audience_segments:
+    - 청년
+    - 가족
+    - 시니어

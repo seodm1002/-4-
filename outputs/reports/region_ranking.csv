@@ -1,0 +1,7 @@
+﻿region,predicted_demand_index,blind_spot_score,facility_supply_index
+Jeonnam,96.49,47.84,0.66
+Gangwon,99.1,47.38,0.67
+Jeonbuk,103.91,46.02,0.74
+Busan,119.3,45.29,0.93
+Jeju,102.54,43.88,0.73
+Seoul,127.15,42.7,1.12

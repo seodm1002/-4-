@@ -1,0 +1,108 @@
+{
+  "source": "sample_fallback",
+  "api_enabled": false,
+  "regions": {
+    "Seoul": {
+      "cultural_event_supply": 1.18,
+      "facility_supply_index": 1.12,
+      "museum_count": 46,
+      "library_count": 190,
+      "vulnerable_population_index": 0.38,
+      "transit_access_index": 0.92,
+      "late_culture_gap": 0.28,
+      "official_event_count": 18,
+      "official_facility_count": 12,
+      "official_library_count": 9,
+      "source_notes": "공연·전시·시설 공급이 높지만 특정 생활권의 체감 접근성 격차를 가정한 샘플입니다.",
+      "recommendations": [
+        "생활권 단위 이동 시간이 긴 지역엔 소규모 순회형 프로그램이 효과적입니다.",
+        "퇴근 후 참여 가능한 야간 프로그램 수요를 별도 분리해 볼 필요가 있습니다."
+      ]
+    },
+    "Busan": {
+      "cultural_event_supply": 0.97,
+      "facility_supply_index": 0.93,
+      "museum_count": 22,
+      "library_count": 68,
+      "vulnerable_population_index": 0.44,
+      "transit_access_index": 0.81,
+      "late_culture_gap": 0.36,
+      "official_event_count": 12,
+      "official_facility_count": 8,
+      "official_library_count": 6,
+      "source_notes": "관광 수요는 높지만 생활권 간 프로그램 접근 차이를 반영한 샘플입니다.",
+      "recommendations": [
+        "관광객과 주민 수요를 분리해 주말·비수기 프로그램을 다르게 설계하는 편이 좋습니다.",
+        "실내형 가족 프로그램과 해양관광 연계 콘텐츠를 함께 보는 편이 좋습니다."
+      ]
+    },
+    "Gangwon": {
+      "cultural_event_supply": 0.71,
+      "facility_supply_index": 0.67,
+      "museum_count": 12,
+      "library_count": 35,
+      "vulnerable_population_index": 0.57,
+      "transit_access_index": 0.61,
+      "late_culture_gap": 0.58,
+      "official_event_count": 8,
+      "official_facility_count": 5,
+      "official_library_count": 4,
+      "source_notes": "광역 분산형 생활권에서 이동 접근성이 낮은 상황을 가정한 샘플입니다.",
+      "recommendations": [
+        "이동형 문화버스·순회형 프로그램 같은 분산형 공급 전략이 유효합니다.",
+        "날씨 영향을 덜 받는 실내형 거점 프로그램을 강화할 필요가 있습니다."
+      ]
+    },
+    "Jeonbuk": {
+      "cultural_event_supply": 0.76,
+      "facility_supply_index": 0.74,
+      "museum_count": 13,
+      "library_count": 39,
+      "vulnerable_population_index": 0.52,
+      "transit_access_index": 0.64,
+      "late_culture_gap": 0.49,
+      "official_event_count": 9,
+      "official_facility_count": 6,
+      "official_library_count": 4,
+      "source_notes": "중소도시와 농촌권의 체감 문화접근성 차이를 반영한 샘플입니다.",
+      "recommendations": [
+        "생활문화센터와 도서관을 함께 쓰는 복합형 프로그램이 효율적입니다.",
+        "주말 가족형과 평일 시니어형 프로그램을 나눠서 운영하는 편이 좋습니다."
+      ]
+    },
+    "Jeonnam": {
+      "cultural_event_supply": 0.69,
+      "facility_supply_index": 0.66,
+      "museum_count": 11,
+      "library_count": 32,
+      "vulnerable_population_index": 0.60,
+      "transit_access_index": 0.58,
+      "late_culture_gap": 0.63,
+      "official_event_count": 7,
+      "official_facility_count": 5,
+      "official_library_count": 4,
+      "source_notes": "고령층과 이동 취약 생활권이 겹치는 조건을 반영한 샘플입니다.",
+      "recommendations": [
+        "낮 시간대 소규모 방문형 프로그램과 지역 거점 연계가 필요합니다.",
+        "교통 접근성이 낮은 지역은 문화행사보다 문화서비스 전달 방식 개선이 우선입니다."
+      ]
+    },
+    "Jeju": {
+      "cultural_event_supply": 0.88,
+      "facility_supply_index": 0.73,
+      "museum_count": 14,
+      "library_count": 19,
+      "vulnerable_population_index": 0.41,
+      "transit_access_index": 0.55,
+      "late_culture_gap": 0.46,
+      "official_event_count": 11,
+      "official_facility_count": 7,
+      "official_library_count": 3,
+      "source_notes": "관광 수요는 강하지만 정주 인구 생활권 접근성 차이가 있는 상황을 반영한 샘플입니다.",
+      "recommendations": [
+        "관광형 대형행사와 주민형 상설 프로그램을 분리해 관리하는 편이 좋습니다.",
+        "비수기와 우천기 수요를 붙잡을 실내형 콘텐츠가 중요합니다."
+      ]
+    }
+  }
+}
